@@ -143,15 +143,6 @@ Add multiple drugs to prescription
 Link prescription to orders
 Automatic notification generation
 
-
-👨‍💻 Author
-B Neeharika (PES2UG23CS114)
-Bhoomika H B (PES2UG23CS126)
-
-Email: nhkb99@gmail.com
-       bhoomi172021@gmail.com
-       
-
 🙏 Acknowledgments
 
 Built as a database management project
